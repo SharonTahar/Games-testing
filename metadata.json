@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake Studio",
+  "description": "A high-fidelity, retro-modern Snake game with AI-powered roasts and neon aesthetics.",
+  "requestFramePermissions": [],
+  "prompt": "Create a modern snake game"
+}
